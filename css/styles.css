@@ -7,11 +7,11 @@
 /* Design tokens */
 :root {
     /* Colors */
-    --color-primary: #2563eb;
+    --color-primary: #7c3aed;
     --color-primary-hover: #1d4ed8;
     --color-text: #172033;
     --color-text-muted: #64748b;
-    --color-background: #f1f4f6;
+    --color-background: #e8ecee;
     --color-surface: #f2efef;
     --color-border: #ccd2da;
     --color-badge:dodgerblue;
